@@ -1,0 +1,121 @@
+{
+  "source_file": "C:\\Users\\keshe\\.gemini\\antigravity\\scratch\\Loan-Default-Risk-Analysis\\data\\raw\\synthetic_loan_applications.csv",
+  "raw_shape": [
+    12525,
+    25
+  ],
+  "cleaned_shape": [
+    12500,
+    36
+  ],
+  "duplicates_removed": 25,
+  "employment_length_imputed": 150,
+  "missing_before_cleaning": {
+    "loan_id": 0,
+    "member_id": 0,
+    "loan_amount": 0,
+    "funded_amount": 0,
+    "annual_income": 0,
+    "employment_length": 151,
+    "home_ownership": 0,
+    "loan_grade": 0,
+    "loan_purpose": 0,
+    "interest_rate": 0,
+    "term_months": 0,
+    "debt_to_income": 0,
+    "credit_score": 0,
+    "application_date": 0,
+    "approval_date": 719,
+    "disbursement_date": 1114,
+    "first_payment_date": 1114,
+    "last_payment_date": 1114,
+    "loan_status": 1114,
+    "total_payment": 0,
+    "outstanding_balance": 0,
+    "default_flag": 0,
+    "state": 0,
+    "verification_status": 0,
+    "installment_amount": 0
+  },
+  "missing_after_cleaning": {
+    "loan_id": 0,
+    "member_id": 0,
+    "loan_amount": 0,
+    "funded_amount": 0,
+    "annual_income": 0,
+    "employment_length": 0,
+    "home_ownership": 0,
+    "loan_grade": 0,
+    "loan_purpose": 0,
+    "interest_rate": 0,
+    "term_months": 0,
+    "debt_to_income": 0,
+    "credit_score": 0,
+    "application_date": 0,
+    "approval_date": 718,
+    "disbursement_date": 1113,
+    "first_payment_date": 1113,
+    "last_payment_date": 1113,
+    "loan_status": 1113,
+    "total_payment": 0,
+    "outstanding_balance": 0,
+    "default_flag": 0,
+    "state": 0,
+    "verification_status": 0,
+    "installment_amount": 0,
+    "is_approved": 0,
+    "is_disbursed": 0,
+    "funnel_stage": 0,
+    "income_band": 0,
+    "credit_score_band": 0,
+    "loan_amount_band": 0,
+    "loan_duration_category": 0,
+    "loan_month": 0,
+    "disbursement_month": 1113,
+    "borrower_risk_category": 0,
+    "collection_ratio": 0
+  },
+  "outliers_detected_retained": {
+    "annual_income": {
+      "q1": 44385.3975,
+      "q3": 89560.2775,
+      "iqr": 45174.88,
+      "lower_bound": -23376.9225,
+      "upper_bound": 157322.5975,
+      "outlier_count": 513,
+      "outlier_pct": 4.1
+    },
+    "loan_amount": {
+      "q1": 13500.0,
+      "q3": 26000.0,
+      "iqr": 12500.0,
+      "lower_bound": -5250.0,
+      "upper_bound": 44750.0,
+      "outlier_count": 198,
+      "outlier_pct": 1.58
+    },
+    "debt_to_income": {
+      "q1": 0.1645,
+      "q3": 0.3112,
+      "iqr": 0.1467,
+      "lower_bound": -0.0556,
+      "upper_bound": 0.5313,
+      "outlier_count": 54,
+      "outlier_pct": 0.43
+    },
+    "interest_rate": {
+      "q1": 8.67,
+      "q3": 21.54,
+      "iqr": 12.87,
+      "lower_bound": -10.635,
+      "upper_bound": 40.845,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    }
+  },
+  "funnel_counts": {
+    "total_applications": 12500,
+    "approved_loans": 11782,
+    "disbursed_loans": 11387
+  }
+}
